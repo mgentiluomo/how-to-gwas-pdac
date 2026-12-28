@@ -18,3 +18,11 @@ for f in scripts/dev/figures/fig[0-9]*.R; do Rscript "$f"; done
 | `fig2_power.R` | Predicted against realised power over the replicates; smallest detectable OR against MAF |
 | `fig3_calibration.R` | lambda of the logistic scan by number of components; permutation null of lambda in the Cox scan |
 | `fig4_replicates.R` | I-squared at the causal variants over the replicates; ABF credible-set coverage and rank of the causal variant |
+
+`manuscript_figures.py` draws the four figures of the submitted manuscript from
+the same files (Python 3 with numpy, pandas and matplotlib). It supersedes the
+layout of the three R scripts, not their numbers:
+
+```bash
+python3 scripts/dev/figures/manuscript_figures.py . OUTPUT_DIR
+```
