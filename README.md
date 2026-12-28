@@ -17,8 +17,8 @@ The manuscript explains why each decision is made and when an analysis is or is 
 
 ## Status
 
-Nine stages are published as executable worked analyses, each with annotated
-scripts and committed results from a single canonical run. The remaining stages
+Twelve stages are published as executable worked analyses, each with annotated
+scripts and committed results. The remaining stages
 of the workflow are covered in the manuscript narrative but are not yet worked
 on the demonstration data, and are listed here as not built rather than as
 forthcoming, so that what is available is never overstated.
@@ -31,17 +31,20 @@ forthcoming, so that what is available is never overstated.
 | Ancestry and population structure | Published, with scripts and results |
 | Statistical power | Published, with scripts and results |
 | Association testing, binary outcome | Published, with scripts and results |
+| Association testing, time-to-event outcome | Published, with scripts and results |
+| Association software comparison | Published, with scripts and results |
 | Meta-analysis across ancestry strata | Published, with scripts and results |
 | Fine mapping | Published, with scripts and results |
 | Linkage disequilibrium and what it decides | Published, with scripts and results |
+| Replicates of the simulated phenotype | Published, with scripts and results |
+| Sensitivity analyses cited in the manuscript | Scripts and results in `sections/09_sensitivity_v29/`, no page |
 | Imputation | Not built |
-| Association testing, time-to-event outcome | Not built |
-| Association software comparison | Not built |
 | Functional annotation | Not built |
 | Reporting, replication and FAIR data | Not built |
 
-All figures on the site and in the manuscript come from one canonical run of
-the published pipeline. Where a number appears in more than one place it is the
+The numbers of the worked example come from one canonical run of the published
+pipeline (`RUN_MANIFEST.txt`). The replicates (Section 8, `EXPERIMENTS_MANIFEST.txt`)
+and the sensitivity analyses (Section 9) were run after it and say so. Where a number appears in more than one place it is the
 same number; if you find one that is not, it is a defect and an issue is
 welcome.
 
@@ -101,6 +104,8 @@ how-to-gwas-pdac/
 | 6 | Fine mapping | Burçak Otlu, Erdi Kılıç | `sections/06_finemapping_annotation/` |
 | 6.5 | Functional annotation | Chiara Corradi | `sections/06.5_gwas_annotations/` |
 | 7 | Reporting, replication, FAIR data | Manuel Gentiluomo | `sections/07_reporting_fair/` |
+| 8 | Replicates of the simulated phenotype | Manuel Gentiluomo | `sections/08_replicates/` |
+| 9 | Sensitivity analyses | Manuel Gentiluomo | `sections/09_sensitivity_v29/` |
 |  | Linkage disequilibrium and what it decides | Manuel Gentiluomo | `sections/07_linkage_disequilibrium/` |
 |  | Shared helper scripts, not a manuscript section | Murat Güler | `sections/08_helper_scripts/` |
 
@@ -115,7 +120,7 @@ bash scripts/dev/download_demo_data.sh        # fetches pdac_demo into demo_data
 quarto preview                            # live preview of the companion website
 ```
 
-To reproduce the run every published figure comes from, rather than read it:
+To reproduce the canonical run, rather than read it:
 
 ```bash
 bash scripts/dev/run_all.sh v0.3-data
